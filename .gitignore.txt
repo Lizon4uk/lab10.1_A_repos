@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.pdb
+*.ipch
+*.obj
+*.exe
+*.dll
+*.tmp
+*.cache
+*.db
+
+# Others
+*.zip
+*.rar
+*.7z
+*.mp4
+*.avi
+*.wav
+*.iso
