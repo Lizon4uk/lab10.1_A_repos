@@ -1,0 +1,31 @@
+# Visual Studio cache
+.vs/
+
+# Build directories
+x64/
+Debug/
+Release/
+*/x64/
+*/Debug/
+*/Release/
+
+# Compiled binaries
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+
+# IntelliSense cache
+*.ipch
+*.iobj
+*.idb
+
+# Temporary files
+*.tlog
+*.log
+*.recipe
+*.lastbuildstate
+*.tmp
